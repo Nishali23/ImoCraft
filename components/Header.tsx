@@ -1,5 +1,4 @@
 "use client";
-
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
 import { useState } from "react";
@@ -7,8 +6,9 @@ import { useState } from "react";
 export default function Header() {
   const [isOpen, setIsOpen] = useState(false);
 
+  // Synchronized hover interactions to use premium sunset amber [#B45309] with an ultra-smooth 500ms transition
   const navLink =
-    "relative uppercase text-sm font-medium tracking-[2px] text-[#4F4A45] transition-all duration-300 hover:text-[#7A6F63] after:absolute after:left-0 after:-bottom-1 after:h-[1px] after:w-0 after:bg-[#7A6F63] after:transition-all after:duration-300 hover:after:w-full";
+    "relative uppercase text-sm font-medium tracking-[2px] text-[#4F4A45] transition-all duration-500 hover:text-[#B45309] after:absolute after:left-0 after:-bottom-1 after:h-[1px] after:w-0 after:bg-[#B45309] after:transition-all after:duration-500 hover:after:w-full";
 
   return (
     <header className="fixed top-0 left-0 w-full z-50 bg-transparent">
@@ -39,7 +39,7 @@ export default function Header() {
 
         {/* Mobile Menu Button */}
         <button
-          className="lg:hidden ml-auto text-[#4F4A45]"
+          className="lg:hidden ml-auto text-[#4F4A45] hover:text-[#B45309] transition-colors duration-500"
           onClick={() => setIsOpen(!isOpen)}
         >
           {isOpen ? <X size={28} /> : <Menu size={28} />}
@@ -48,7 +48,7 @@ export default function Header() {
 
       {/* Mobile Menu */}
       <div
-        className={`lg:hidden fixed top-0 right-0 h-screen w-72 bg-[#EFE4D2] shadow-2xl transition-transform duration-300 ${
+        className={`lg:hidden fixed top-0 right-0 h-screen w-72 bg-[#EFE4D2] shadow-2xl transition-transform duration-500 ${
           isOpen ? "translate-x-0" : "translate-x-full"
         }`}
       >
@@ -56,7 +56,7 @@ export default function Header() {
         <div className="flex justify-end p-6">
           <button
             onClick={() => setIsOpen(false)}
-            className="text-[#4F4A45]"
+            className="text-[#4F4A45] hover:text-[#B45309] transition-colors duration-500"
           >
             <X size={28} />
           </button>
