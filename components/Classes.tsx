@@ -77,7 +77,7 @@ export default function Classes() {
             {/* Archway Cutout Container */}
             <div className="relative w-full max-w-[360px] aspect-[4/5] overflow-hidden rounded-t-[180px] rounded-b-[20px] shadow-2xl transition-transform duration-700 hover:scale-[1.02]">
               <Image
-                src="/images/class.jfif"
+                src="/images/class2.jpeg"
                 alt="Resin Art Masterclass"
                 fill
                 className="object-cover"
