@@ -26,7 +26,7 @@ export default function ResinProducts() {
           <div className="lg:absolute lg:-left-24 lg:top-1/2 lg:-translate-y-1/2 w-full lg:w-[380px] aspect-[4/5] z-10">
             <div className="relative w-full h-full rounded-[40px] overflow-hidden shadow-[0_25px_60px_rgba(180,83,9,0.12)] bg-white transition-transform duration-700 hover:scale-[1.01]">
               <Image
-                src="/images/products.jfif"
+                src="/images/products2.png"
                 alt="Premium Resin Products"
                 fill
                 className="object-cover"
